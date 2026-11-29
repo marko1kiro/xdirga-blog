@@ -85,6 +85,7 @@ SLUGS = [
     "otomatisasi-tugas-berulang-tanpa-coding-zapier-gratis",
     "liquid-ai-d1-3-ultra-model-keputusan-teratas",
     "hosting-website-gratis-cloudflare-workers-pages",
+    "openai-balas-gugat-apple-rahasia-dagang-pemasok",
 ]
 
 
