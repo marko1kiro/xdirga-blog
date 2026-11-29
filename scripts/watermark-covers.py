@@ -84,6 +84,7 @@ SLUGS = [
     "deepl-aure-v2-terjemahan-suara-langsung",
     "otomatisasi-tugas-berulang-tanpa-coding-zapier-gratis",
     "liquid-ai-d1-3-ultra-model-keputusan-teratas",
+    "hosting-website-gratis-cloudflare-workers-pages",
 ]
 
 
