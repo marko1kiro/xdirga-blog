@@ -81,6 +81,7 @@ Satu batas yang sering luput adalah branding. Sejumlah ulasan mencatat ekspor pa
 ## Free lawan Plus, bedanya di mana
 
 | Yang dibandingkan | Paket Free | Paket Plus |
+| --- | --- | --- |
 | Maksimal slide per prompt | 10 slide | 100 slide |
 | Branding Gamma di hasil ekspor | Tetap ada | Dihapus |
 | Ekspor ke PDF, PPTX, PNG, dan Google Slides | Bisa | Bisa |
