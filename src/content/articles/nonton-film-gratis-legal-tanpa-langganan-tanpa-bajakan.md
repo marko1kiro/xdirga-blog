@@ -45,6 +45,7 @@ Buat layanan lokal kayak Vidio, Viu, atau iQIYI, media Indonesia memang nyebut m
 Tabel di bawah ini intinya. Kalau lo cuma punya waktu satu menit, baca tabel ini, terus tutup artikelnya.
 
 | Layanan | Bisa dibuka dari Indonesia | Status 2025 sampai 2026 |
+| --- | --- | --- |
 | YouTube film gratis berlabel Free | Bisa, katalog tiap negara berbeda | Aktif, studio rutin mengunggah katalog |
 | Plex | Bisa, Indonesia tidak diblokir | Aktif, gratis beriklan |
 | Prime Video bagian Watch for Free | Bisa, perlu akun Amazon, tanpa langganan Prime | Aktif, menampung katalog Freevee |
