@@ -87,6 +87,7 @@ SLUGS = [
     "hosting-website-gratis-cloudflare-workers-pages",
     "openai-balas-gugat-apple-rahasia-dagang-pemasok",
     "nonton-film-gratis-legal-tanpa-langganan-tanpa-bajakan",
+    "google-akun-diblokir-false-positive-sms-verifikasi",
 ]
 
 
