@@ -89,6 +89,7 @@ SLUGS = [
     "nonton-film-gratis-legal-tanpa-langganan-tanpa-bajakan",
     "google-akun-diblokir-false-positive-sms-verifikasi",
     "ubtech-walker-s3-humanoid-pabrik",
+    "google-business-profile-daftarkan-toko-di-google-maps-gratis",
 ]
 
 
