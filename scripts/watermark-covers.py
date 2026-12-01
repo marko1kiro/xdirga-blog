@@ -91,6 +91,7 @@ SLUGS = [
     "ubtech-walker-s3-humanoid-pabrik",
     "google-business-profile-daftarkan-toko-di-google-maps-gratis",
     "anthropic-tunda-pretraining-openai-batas-superintelligence",
+    "anthropic-claude-celah-enkripsi-kuantum-ml-kem-ml-dsa",
 ]
 
 
