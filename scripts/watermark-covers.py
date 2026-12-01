@@ -90,6 +90,7 @@ SLUGS = [
     "google-akun-diblokir-false-positive-sms-verifikasi",
     "ubtech-walker-s3-humanoid-pabrik",
     "google-business-profile-daftarkan-toko-di-google-maps-gratis",
+    "anthropic-tunda-pretraining-openai-batas-superintelligence",
 ]
 
 
