@@ -94,6 +94,7 @@ SLUGS = [
     "anthropic-claude-celah-enkripsi-kuantum-ml-kem-ml-dsa",
     "gambar-ai-gratis-boleh-dipakai-jualan-cek-lisensi",
     "sakana-ai-app-aplikasi-mobile-gratis",
+    "amazon-ergo-model-ai-open-weights-gratis",
 ]
 
 
