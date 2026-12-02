@@ -92,6 +92,7 @@ SLUGS = [
     "google-business-profile-daftarkan-toko-di-google-maps-gratis",
     "anthropic-tunda-pretraining-openai-batas-superintelligence",
     "anthropic-claude-celah-enkripsi-kuantum-ml-kem-ml-dsa",
+    "gambar-ai-gratis-boleh-dipakai-jualan-cek-lisensi",
 ]
 
 
