@@ -95,6 +95,7 @@ SLUGS = [
     "gambar-ai-gratis-boleh-dipakai-jualan-cek-lisensi",
     "sakana-ai-app-aplikasi-mobile-gratis",
     "amazon-ergo-model-ai-open-weights-gratis",
+    "bikin-formulir-survei-gratis-google-forms",
 ]
 
 
