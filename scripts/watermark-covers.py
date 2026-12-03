@@ -96,6 +96,7 @@ SLUGS = [
     "sakana-ai-app-aplikasi-mobile-gratis",
     "amazon-ergo-model-ai-open-weights-gratis",
     "bikin-formulir-survei-gratis-google-forms",
+    "chatgpt-dots-plus-global",
 ]
 
 
