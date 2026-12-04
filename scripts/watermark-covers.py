@@ -98,6 +98,7 @@ SLUGS = [
     "bikin-formulir-survei-gratis-google-forms",
     "chatgpt-dots-plus-global",
     "meta-muse-charm",
+    "n8n-self-hosted-automasi-kerja-gratis-tanpa-batas-eksekusi",
 ]
 
 
