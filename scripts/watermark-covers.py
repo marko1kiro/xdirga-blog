@@ -99,6 +99,7 @@ SLUGS = [
     "chatgpt-dots-plus-global",
     "meta-muse-charm",
     "n8n-self-hosted-automasi-kerja-gratis-tanpa-batas-eksekusi",
+    "minimax-m4-model-flagship-baru",
 ]
 
 
