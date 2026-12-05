@@ -103,6 +103,7 @@ SLUGS = [
     "flux-3-1-image",
     "qwen4-35b-a3b-model-open-weight-gratis-alibaba",
     "olahraga-di-rumah-gratis-aplikasi-tanpa-gym-tanpa-alat",
+    "medgemma-2-model-ai-kesehatan-gratis-google",
 ]
 
 
