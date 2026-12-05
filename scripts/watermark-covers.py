@@ -101,6 +101,7 @@ SLUGS = [
     "n8n-self-hosted-automasi-kerja-gratis-tanpa-batas-eksekusi",
     "minimax-m4-model-flagship-baru",
     "flux-3-1-image",
+    "olahraga-di-rumah-gratis-aplikasi-tanpa-gym-tanpa-alat",
 ]
 
 
