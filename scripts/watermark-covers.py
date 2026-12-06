@@ -105,6 +105,7 @@ SLUGS = [
     "olahraga-di-rumah-gratis-aplikasi-tanpa-gym-tanpa-alat",
     "medgemma-2-model-ai-kesehatan-gratis-google",
     "jualan-di-tokopedia-dan-shopee-gratis-buka-toko-dari-nol",
+    "chrome-tolak-sertifikat-p-256-15-maret-2027",
 ]
 
 
