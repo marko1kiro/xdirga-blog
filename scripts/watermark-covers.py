@@ -104,6 +104,7 @@ SLUGS = [
     "qwen4-35b-a3b-model-open-weight-gratis-alibaba",
     "olahraga-di-rumah-gratis-aplikasi-tanpa-gym-tanpa-alat",
     "medgemma-2-model-ai-kesehatan-gratis-google",
+    "jualan-di-tokopedia-dan-shopee-gratis-buka-toko-dari-nol",
 ]
 
 
