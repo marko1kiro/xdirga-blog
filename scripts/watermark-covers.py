@@ -109,6 +109,7 @@ SLUGS = [
     "youtube-setop-bayar-lagu-ai-uang-langganan",
     "belajar-coding-gratis-dari-nol-jalur-bisa-diikuti-sampai-bisa",
     "coba-ai-berat-gratis-pakai-gpu-google-colab",
+    "xiaomi-18-rilis-10-desember",
 ]
 
 
