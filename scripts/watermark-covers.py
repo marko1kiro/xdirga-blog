@@ -107,6 +107,7 @@ SLUGS = [
     "jualan-di-tokopedia-dan-shopee-gratis-buka-toko-dari-nol",
     "chrome-tolak-sertifikat-p-256-15-maret-2027",
     "youtube-setop-bayar-lagu-ai-uang-langganan",
+    "belajar-coding-gratis-dari-nol-jalur-bisa-diikuti-sampai-bisa",
 ]
 
 
