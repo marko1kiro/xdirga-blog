@@ -382,7 +382,7 @@ try {
   // jadi artikel tertua bisa pindah ke halaman 7. Ambil semua halaman sampai
   // 404 supaya cek ini tidak basi lagi saat jumlah Berita bertambah.
   const beritaPages = [beritaHtml];
-  for (let p = 2; p <= 12; p++) {
+  for (let p = 2; p <= 20; p++) {
     const res = await fetch(BASE + `/kategori/berita/${p}/`);
     if (res.status !== 200) break;
     beritaPages.push(await res.text());

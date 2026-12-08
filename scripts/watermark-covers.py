@@ -112,6 +112,7 @@ SLUGS = [
     "xiaomi-18-rilis-10-desember",
     "gmail-penuh-bersihin-15-gb-gratis-tanpa-hapus-yang-penting",
     "interoperable-context-openai-nvidia-microsoft-notion",
+    "spirit-v18-model-robot-open-source",
 ]
 
 
