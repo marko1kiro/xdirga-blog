@@ -110,6 +110,7 @@ SLUGS = [
     "belajar-coding-gratis-dari-nol-jalur-bisa-diikuti-sampai-bisa",
     "coba-ai-berat-gratis-pakai-gpu-google-colab",
     "xiaomi-18-rilis-10-desember",
+    "gmail-penuh-bersihin-15-gb-gratis-tanpa-hapus-yang-penting",
 ]
 
 
