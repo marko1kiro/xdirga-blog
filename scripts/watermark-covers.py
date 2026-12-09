@@ -115,6 +115,7 @@ SLUGS = [
     "spirit-v18-model-robot-open-source",
     "baca-buku-digital-gratis-legal-hp-ipusnas-gutenberg",
     "nothing-ear-note-earbuds-case-perekam-rapat-ai",
+    "nano-banana-3-model-gambar-google-gemini",
 ]
 
 
