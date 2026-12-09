@@ -114,6 +114,7 @@ SLUGS = [
     "interoperable-context-openai-nvidia-microsoft-notion",
     "spirit-v18-model-robot-open-source",
     "baca-buku-digital-gratis-legal-hp-ipusnas-gutenberg",
+    "nothing-ear-note-earbuds-case-perekam-rapat-ai",
 ]
 
 
