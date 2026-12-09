@@ -113,6 +113,7 @@ SLUGS = [
     "gmail-penuh-bersihin-15-gb-gratis-tanpa-hapus-yang-penting",
     "interoperable-context-openai-nvidia-microsoft-notion",
     "spirit-v18-model-robot-open-source",
+    "baca-buku-digital-gratis-legal-hp-ipusnas-gutenberg",
 ]
 
 
