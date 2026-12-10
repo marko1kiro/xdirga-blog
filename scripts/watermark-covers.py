@@ -117,6 +117,7 @@ SLUGS = [
     "nothing-ear-note-earbuds-case-perekam-rapat-ai",
     "nano-banana-3-model-gambar-google-gemini",
     "terima-bayar-pakai-qris-warung-bisa-terima-semua-e-wallet",
+    "hp-amplify-elitepad-wolf-for-ai",
 ]
 
 
