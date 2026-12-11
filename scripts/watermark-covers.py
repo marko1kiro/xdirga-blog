@@ -120,6 +120,7 @@ SLUGS = [
     "hp-amplify-elitepad-wolf-for-ai",
     "black-forest-labs-akuisisi-mimic-robotics",
     "cari-jurnal-gratis-tugas-kuliah-google-scholar-core",
+    "proton-lumo-code-agen-coding-ai-open-source-terminal",
 ]
 
 
