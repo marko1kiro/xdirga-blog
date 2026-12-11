@@ -121,6 +121,7 @@ SLUGS = [
     "black-forest-labs-akuisisi-mimic-robotics",
     "cari-jurnal-gratis-tugas-kuliah-google-scholar-core",
     "proton-lumo-code-agen-coding-ai-open-source-terminal",
+    "gemini-transcribe-1-rekaman-8-jam-jadi-teks",
 ]
 
 
