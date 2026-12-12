@@ -27,3 +27,8 @@ export const FOOTER_STATIC = [
 ] as const;
 
 export const PAGE_SIZE = 3;
+
+// Arsip semua artikel (/artikel/) memakai halaman lebih besar dari arsip
+// kategori/tag/author supaya jumlah halamannya masuk akal (98 artikel =
+// 11 halaman, bukan 33).
+export const ARTICLE_ARCHIVE_PAGE_SIZE = 9;

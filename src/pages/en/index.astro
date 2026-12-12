@@ -35,9 +35,11 @@ const latest = all.filter((a) => articleSlug(a) !== featuredSlug).slice(0, 6);
 const latestSlugs = new Set(latest.map(articleSlug));
 const learn = all.filter((a) => ['tips', 'edukasi'].includes(a.data.category)).slice(0, 3);
 const picks = all.filter((a) => ['bisnis', 'lifestyle', 'berita'].includes(a.data.category)).slice(0, 3);
-const discovery = all.filter(
-  (a) => articleSlug(a) !== featuredSlug && !latestSlugs.has(articleSlug(a)),
-);
+// Capped at 9: unbounded, this section grows with the total article
+// count (13 Dec 2026 incident, it held 91 cards). Rest lives in /artikel/.
+const discovery = all
+  .filter((a) => articleSlug(a) !== featuredSlug && !latestSlugs.has(articleSlug(a)))
+  .slice(0, 9);
 
 const websiteJsonLd = {
   '@context': 'https://schema.org',
@@ -163,6 +165,9 @@ const websiteJsonLd = {
               <CompactCard post={post} lang={lang} />
             ))}
           </div>
+          <a href="/artikel/" class="mt-5 inline-block text-sm font-semibold text-primary transition hover:text-primary-hover">
+            {t.seeAll('articles')} →
+          </a>
         </div>
         <aside>
           <h2 class="text-sm font-bold tracking-[0.12em] text-primary uppercase">{t.popularTopics}</h2>

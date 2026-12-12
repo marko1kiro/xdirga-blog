@@ -1,0 +1,57 @@
+---
+import type { GetStaticPaths } from 'astro';
+import ArchiveLayout from '../../../layouts/ArchiveLayout.astro';
+import {
+  archivePageDescription,
+  getPublishedArticles,
+  type BreadcrumbItem,
+} from '../../../lib/articles';
+import { ARTICLE_ARCHIVE_PAGE_SIZE, SITE } from '../../../lib/site';
+
+// Arsip semua artikel, halaman 2 dst. Halaman 1 ada di artikel/index.astro.
+export const getStaticPaths: GetStaticPaths = async () => {
+  const all = await getPublishedArticles();
+  const lastPage = Math.ceil(all.length / ARTICLE_ARCHIVE_PAGE_SIZE);
+  if (lastPage < 2) return [];
+  return Array.from({ length: lastPage - 1 }, (_, i) => ({
+    params: { page: String(i + 2) },
+  }));
+};
+
+const currentPage = Number(Astro.params.page);
+const all = await getPublishedArticles();
+const lastPage = Math.max(1, Math.ceil(all.length / ARTICLE_ARCHIVE_PAGE_SIZE));
+const posts = all.slice(
+  (currentPage - 1) * ARTICLE_ARCHIVE_PAGE_SIZE,
+  currentPage * ARTICLE_ARCHIVE_PAGE_SIZE,
+);
+const pageUrl = (n: number) => (n === 1 ? '/artikel/' : `/artikel/page/${n}/`);
+const description =
+  'Arsip semua artikel XDIRGA BLOG. Berita, teknologi, tips, edukasi, bisnis, dan lifestyle, diurutkan dari yang paling baru.';
+---
+
+<ArchiveLayout
+  title={`Semua Artikel (Halaman ${currentPage})`}
+  description={archivePageDescription(description, currentPage, lastPage, 'semua artikel')}
+  heading="Semua Artikel"
+  intro="Semua tulisan XDIRGA BLOG dari yang paling baru. Berita, teknologi, tips, edukasi, bisnis, dan lifestyle dalam satu tempat."
+  posts={posts}
+  currentPage={currentPage}
+  lastPage={lastPage}
+  pageUrl={pageUrl}
+  breadcrumb={[
+    { label: 'Beranda', href: '/' },
+    { label: 'Semua Artikel', href: '/artikel/' },
+    { label: `Halaman ${currentPage}` },
+  ] satisfies BreadcrumbItem[]}
+  jsonLd={[
+    {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      name: 'Semua Artikel',
+      description,
+      url: new URL(pageUrl(currentPage), SITE.url).href,
+      isPartOf: { '@type': 'WebSite', name: SITE.name, url: SITE.url },
+    },
+  ]}
+/>

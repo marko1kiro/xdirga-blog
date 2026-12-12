@@ -79,6 +79,8 @@ const expectedRoutes = [
   '/en/author/xdirga/',
   '/tools/',
   '/tools/chatgpt/',
+  '/artikel/',
+  '/artikel/page/2/',
 ];
 for (const r of expectedRoutes) ok(`rute wajib ada ${r}`, allRoutes.includes(r));
 ok('rute /en/tag/ ada (min. 1 tag)', allRoutes.some((r) => r.startsWith('/en/tag/')));
@@ -89,7 +91,10 @@ const home = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
 ok('draf tidak ada di sitemap', !sitemap.includes('catatan-draft-contoh'));
 ok('draf tidak ada di homepage', !home.includes('catatan-draft-contoh'));
 const publishedCount = fs.readdirSync(path.join(root, 'src/content/articles')).filter((f) => /\.(md|mdx)$/.test(f)).filter((f) => /status:\s*published/.test(fs.readFileSync(path.join(root, 'src/content/articles', f), 'utf8'))).length;
-ok(`sitemap berisi ${publishedCount} artikel`, (sitemap.match(/\/artikel\//g) || []).length === publishedCount, `${(sitemap.match(/\/artikel\//g) || []).length} artikel`);
+// Hanya URL detail artikel yang dihitung; arsip /artikel/ dan
+// /artikel/page/<n>/ bukan artikel.
+const sitemapArticleCount = (sitemap.match(/\/artikel\/(?!page\/)[^/<]+\//g) || []).length;
+ok(`sitemap berisi ${publishedCount} artikel`, sitemapArticleCount === publishedCount, `${sitemapArticleCount} artikel`);
 ok('sitemap tidak berisi /search/', !sitemap.includes('/search'));
 ok('homepage berisi judul XDIRGA BLOG', home.includes('XDIRGA') && home.includes('Sedang Tren'));
 
@@ -130,6 +135,20 @@ const kontakEn = fs.readFileSync(path.join(dist, 'en/contact/index.html'), 'utf8
 const BUTTONDOWN_ACTION = 'https://buttondown.com/api/emails/embed-subscribe/xdirgablog';
 ok('newsletter: FollowSection dirender di beranda ID', home.includes('data-follow-section'));
 ok('newsletter: FollowSection dirender di beranda EN', enHome.includes('data-follow-section'));
+
+// Section "Jelajahi Lebih Lanjut" / "Explore More" di homepage WAJIB
+// dibatasi 9 kartu (insiden 13 Des 2026: tanpa batas isinya 91 kartu,
+// homepage jadi scroll tanpa pagination). Sisanya di arsip /artikel/.
+function exploreCardCount(html, title, asideTitle) {
+  const start = html.indexOf(title);
+  const end = html.indexOf(asideTitle);
+  if (start < 0 || end <= start) return -1;
+  return (html.slice(start, end).match(/href="\/artikel\/(?!page\/)[^"]+\/"/g) || []).length;
+}
+const exploreId = exploreCardCount(home, 'Jelajahi Lebih Lanjut', 'Topik Populer');
+ok('homepage Jelajahi Lebih Lanjut maks 9 kartu', exploreId >= 0 && exploreId <= 9, `${exploreId} kartu`);
+const exploreEn = exploreCardCount(enHome, 'Explore More', 'Popular Topics');
+ok('homepage EN Explore More maks 9 kartu', exploreEn >= 0 && exploreEn <= 9, `${exploreEn} kartu`);
 for (const [label, html] of [
   ['beranda ID', home],
   ['beranda EN', enHome],

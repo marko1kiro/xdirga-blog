@@ -1,0 +1,42 @@
+---
+import ArchiveLayout from '../../layouts/ArchiveLayout.astro';
+import { getPublishedArticles, type BreadcrumbItem } from '../../lib/articles';
+import { ARTICLE_ARCHIVE_PAGE_SIZE, SITE } from '../../lib/site';
+
+// Arsip semua artikel, halaman 1. Halaman 2 dst di artikel/page/[page].astro
+// (pola yang sama dengan arsip Tools, karena [...slug].astro sudah memakai
+// rest param di folder ini).
+const all = await getPublishedArticles();
+const lastPage = Math.max(1, Math.ceil(all.length / ARTICLE_ARCHIVE_PAGE_SIZE));
+const featured = all[0] ?? null;
+const posts = all.slice(1, ARTICLE_ARCHIVE_PAGE_SIZE);
+const pageUrl = (n: number) => (n === 1 ? '/artikel/' : `/artikel/page/${n}/`);
+const description =
+  'Arsip semua artikel XDIRGA BLOG. Berita, teknologi, tips, edukasi, bisnis, dan lifestyle, diurutkan dari yang paling baru.';
+---
+
+<ArchiveLayout
+  title="Semua Artikel"
+  description={description}
+  heading="Semua Artikel"
+  intro="Semua tulisan XDIRGA BLOG dari yang paling baru. Berita, teknologi, tips, edukasi, bisnis, dan lifestyle dalam satu tempat."
+  featured={featured}
+  posts={posts}
+  currentPage={1}
+  lastPage={lastPage}
+  pageUrl={pageUrl}
+  breadcrumb={[
+    { label: 'Beranda', href: '/' },
+    { label: 'Semua Artikel' },
+  ] satisfies BreadcrumbItem[]}
+  jsonLd={[
+    {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      name: 'Semua Artikel',
+      description,
+      url: new URL('/artikel/', SITE.url).href,
+      isPartOf: { '@type': 'WebSite', name: SITE.name, url: SITE.url },
+    },
+  ]}
+/>
