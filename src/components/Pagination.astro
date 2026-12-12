@@ -1,0 +1,78 @@
+---
+interface Props {
+  currentPage: number;
+  lastPage: number;
+  /** URL halaman n (1 = halaman pertama arsip). */
+  pageUrl: (page: number) => string;
+  /** Label berbentuk "← Sebelumnya" / "Berikutnya →". */
+  prevLabel: string;
+  nextLabel: string;
+  ariaLabel: string;
+  /** Atribut data-* tambahan untuk nav (mis. data-tools-pagination). */
+  navDataAttr?: string;
+}
+
+const { currentPage, lastPage, pageUrl, prevLabel, nextLabel, ariaLabel, navDataAttr } = Astro.props;
+
+// Jendela nomor halaman: pertama, terakhir, dan tetangga halaman aktif.
+// Sisanya diringkas jadi elipsis supaya pagination tidak overflow di HP
+// (insiden 13 Des 2026: 11 tombol nomor berderet sampai keluar layar).
+const windowPages = [...new Set([1, currentPage - 1, currentPage, currentPage + 1, lastPage])]
+  .filter((p) => p >= 1 && p <= lastPage)
+  .sort((a, b) => a - b);
+const items: (number | '…')[] = [];
+windowPages.forEach((p, i) => {
+  if (i > 0 && p - windowPages[i - 1] > 1) items.push('…');
+  items.push(p);
+});
+
+// Panah prev/next selalu tampil, katanya disembunyikan di layar kecil.
+const splitLabel = (label: string) =>
+  label.startsWith('←')
+    ? { arrow: '←', word: label.slice(1).trim() }
+    : { arrow: '→', word: label.replace(/→$/, '').trim() };
+const prev = splitLabel(prevLabel);
+const next = splitLabel(nextLabel);
+
+const btn =
+  'inline-flex min-w-10 items-center justify-center rounded-xl border px-3 py-2.5 text-sm font-semibold transition sm:px-4';
+const btnIdle = 'border-border bg-surface text-text hover:border-primary hover:text-primary';
+---
+
+{
+  lastPage > 1 && (
+    <nav
+      class="mt-12 flex flex-wrap items-center justify-center gap-1.5 sm:gap-2"
+      aria-label={ariaLabel}
+      {...(navDataAttr ? { [navDataAttr]: true } : {})}
+    >
+      {currentPage > 1 && (
+        <a href={pageUrl(currentPage - 1)} aria-label={prevLabel} class:list={[btn, btnIdle]}>
+          <span aria-hidden="true">{prev.arrow}</span>
+          <span class="hidden sm:inline">&nbsp;{prev.word}</span>
+        </a>
+      )}
+      {items.map((item) =>
+        item === '…' ? (
+          <span class="px-1 text-sm font-semibold text-text-secondary" aria-hidden="true">
+            …
+          </span>
+        ) : (
+          <a
+            href={pageUrl(item)}
+            aria-current={item === currentPage ? 'page' : undefined}
+            class:list={[btn, item === currentPage ? 'border-primary bg-primary text-white' : btnIdle]}
+          >
+            {item}
+          </a>
+        ),
+      )}
+      {currentPage < lastPage && (
+        <a href={pageUrl(currentPage + 1)} aria-label={nextLabel} class:list={[btn, btnIdle]}>
+          <span class="hidden sm:inline">{next.word}&nbsp;</span>
+          <span aria-hidden="true">{next.arrow}</span>
+        </a>
+      )}
+    </nav>
+  )
+}

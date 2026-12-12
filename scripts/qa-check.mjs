@@ -149,6 +149,14 @@ const exploreId = exploreCardCount(home, 'Jelajahi Lebih Lanjut', 'Topik Populer
 ok('homepage Jelajahi Lebih Lanjut maks 9 kartu', exploreId >= 0 && exploreId <= 9, `${exploreId} kartu`);
 const exploreEn = exploreCardCount(enHome, 'Explore More', 'Popular Topics');
 ok('homepage EN Explore More maks 9 kartu', exploreEn >= 0 && exploreEn <= 9, `${exploreEn} kartu`);
+
+// Pagination arsip berjendela: dari halaman 1 yang tampil hanya
+// 1, 2, elipsis, halaman terakhir (bukan semua nomor berderet).
+const arsipHtml = fs.readFileSync(path.join(dist, 'artikel/index.html'), 'utf8');
+ok(
+  'pagination arsip berjendela dengan elipsis',
+  arsipHtml.includes('…') && !arsipHtml.includes('href="/artikel/page/5/"'),
+);
 for (const [label, html] of [
   ['beranda ID', home],
   ['beranda EN', enHome],
@@ -305,6 +313,11 @@ try {
     const overflowArt = await evalJs(`document.documentElement.scrollWidth - document.documentElement.clientWidth`);
     ok(`tidak ada horizontal overflow artikel ${label}px`, overflowArt === 0, `kelebihan ${overflowArt}px`);
     await shot(`artikel-${label}.png`);
+    // Arsip artikel ikut dicek: pagination-nya pernah overflow di HP
+    // (13 Des 2026, 11 tombol nomor berderet keluar layar).
+    await nav(BASE + '/artikel/');
+    const overflowArsip = await evalJs(`document.documentElement.scrollWidth - document.documentElement.clientWidth`);
+    ok(`tidak ada horizontal overflow arsip artikel ${label}px`, overflowArsip === 0, `kelebihan ${overflowArsip}px`);
   }
 
   // Dark mode + persistence
