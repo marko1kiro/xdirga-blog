@@ -123,6 +123,7 @@ SLUGS = [
     "proton-lumo-code-agen-coding-ai-open-source-terminal",
     "gemini-transcribe-1-rekaman-8-jam-jadi-teks",
     "edit-video-gratis-davinci-resolve-tanpa-langganan",
+    "gpt-6-3-astra-openai-bisa-dengar-dan-lihat-video",
 ]
 
 
