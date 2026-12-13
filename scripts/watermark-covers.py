@@ -125,6 +125,7 @@ SLUGS = [
     "edit-video-gratis-davinci-resolve-tanpa-langganan",
     "gpt-6-3-astra-openai-bisa-dengar-dan-lihat-video",
     "perplexity-decider-masuk-nvidia-nim-endpoint-gratis",
+    "scan-ktp-dokumen-pakai-hp-gratis-tanpa-aplikasi-tambahan",
 ]
 
 
