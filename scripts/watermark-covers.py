@@ -126,6 +126,7 @@ SLUGS = [
     "gpt-6-3-astra-openai-bisa-dengar-dan-lihat-video",
     "perplexity-decider-masuk-nvidia-nim-endpoint-gratis",
     "scan-ktp-dokumen-pakai-hp-gratis-tanpa-aplikasi-tambahan",
+    "gemini-live-bisa-ngetik-sambil-ngobrol",
 ]
 
 
