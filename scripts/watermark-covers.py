@@ -128,6 +128,7 @@ SLUGS = [
     "scan-ktp-dokumen-pakai-hp-gratis-tanpa-aplikasi-tambahan",
     "gemini-live-bisa-ngetik-sambil-ngobrol",
     "github-copilot-decision-models-32-pertanyaan",
+    "meditasi-tidur-gratis-insight-timer",
 ]
 
 
