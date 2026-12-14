@@ -130,6 +130,7 @@ SLUGS = [
     "github-copilot-decision-models-32-pertanyaan",
     "meditasi-tidur-gratis-insight-timer",
     "openai-12-manuskrip-matematika-riemann-abc",
+    "minico-m2-model-ai-1-7b-gratis-laptop",
 ]
 
 
