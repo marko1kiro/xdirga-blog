@@ -131,6 +131,7 @@ SLUGS = [
     "meditasi-tidur-gratis-insight-timer",
     "openai-12-manuskrip-matematika-riemann-abc",
     "minico-m2-model-ai-1-7b-gratis-laptop",
+    "satu-link-bio-jualan-gratis-linktree",
 ]
 
 
