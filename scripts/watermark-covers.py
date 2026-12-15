@@ -133,6 +133,7 @@ SLUGS = [
     "minico-m2-model-ai-1-7b-gratis-laptop",
     "satu-link-bio-jualan-gratis-linktree",
     "agen-gemini-gratis-google-belum-indonesia",
+    "sakana-code-open-source-fugu-max-v2",
 ]
 
 
