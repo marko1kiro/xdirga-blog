@@ -134,6 +134,7 @@ SLUGS = [
     "satu-link-bio-jualan-gratis-linktree",
     "agen-gemini-gratis-google-belum-indonesia",
     "sakana-code-open-source-fugu-max-v2",
+    "belajar-matematika-sains-gratis-khan-academy-bahasa-indonesia",
 ]
 
 
