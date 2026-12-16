@@ -136,6 +136,7 @@ SLUGS = [
     "sakana-code-open-source-fugu-max-v2",
     "belajar-matematika-sains-gratis-khan-academy-bahasa-indonesia",
     "nvidia-nemotron-3-5-decision-open-weight-gratis",
+    "google-lyria-4-model-musik-ai-edit-per-bagian",
 ]
 
 
