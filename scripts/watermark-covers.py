@@ -135,6 +135,7 @@ SLUGS = [
     "agen-gemini-gratis-google-belum-indonesia",
     "sakana-code-open-source-fugu-max-v2",
     "belajar-matematika-sains-gratis-khan-academy-bahasa-indonesia",
+    "nvidia-nemotron-3-5-decision-open-weight-gratis",
 ]
 
 
