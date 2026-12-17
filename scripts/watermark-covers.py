@@ -138,6 +138,7 @@ SLUGS = [
     "nvidia-nemotron-3-5-decision-open-weight-gratis",
     "google-lyria-4-model-musik-ai-edit-per-bagian",
     "blender-gratis-model-3d-animasi-tanpa-langganan",
+    "gemini-live-duplex-1-bisa-nyela-sambil-lihat-kamera",
 ]
 
 
