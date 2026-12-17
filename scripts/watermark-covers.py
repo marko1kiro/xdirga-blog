@@ -139,6 +139,7 @@ SLUGS = [
     "google-lyria-4-model-musik-ai-edit-per-bagian",
     "blender-gratis-model-3d-animasi-tanpa-langganan",
     "gemini-live-duplex-1-bisa-nyela-sambil-lihat-kamera",
+    "perplexity-hydra-1-flash-model-riset-open-weight",
 ]
 
 
