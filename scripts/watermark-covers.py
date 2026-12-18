@@ -141,6 +141,7 @@ SLUGS = [
     "gemini-live-duplex-1-bisa-nyela-sambil-lihat-kamera",
     "perplexity-hydra-1-flash-model-riset-open-weight",
     "hp-hilang-bisa-dilacak-find-hub-find-my",
+    "mistral-5-nano-flash-open-weight-satu-gpu",
 ]
 
 
