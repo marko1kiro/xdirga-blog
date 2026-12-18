@@ -140,6 +140,7 @@ SLUGS = [
     "blender-gratis-model-3d-animasi-tanpa-langganan",
     "gemini-live-duplex-1-bisa-nyela-sambil-lihat-kamera",
     "perplexity-hydra-1-flash-model-riset-open-weight",
+    "hp-hilang-bisa-dilacak-find-hub-find-my",
 ]
 
 
