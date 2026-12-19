@@ -143,6 +143,7 @@ SLUGS = [
     "hp-hilang-bisa-dilacak-find-hub-find-my",
     "mistral-5-nano-flash-open-weight-satu-gpu",
     "raycast-agents-gratis-mac-claude-chatgpt",
+    "catat-lari-sepeda-gratis-strava-tanpa-smartwatch",
 ]
 
 
