@@ -145,6 +145,7 @@ SLUGS = [
     "raycast-agents-gratis-mac-claude-chatgpt",
     "catat-lari-sepeda-gratis-strava-tanpa-smartwatch",
     "tiktok-didenda-ue-1-91-miliar-euro-infinite-scroll",
+    "gemini-helium-google-model-cepat-irit-token",
 ]
 
 
