@@ -144,6 +144,7 @@ SLUGS = [
     "mistral-5-nano-flash-open-weight-satu-gpu",
     "raycast-agents-gratis-mac-claude-chatgpt",
     "catat-lari-sepeda-gratis-strava-tanpa-smartwatch",
+    "tiktok-didenda-ue-1-91-miliar-euro-infinite-scroll",
 ]
 
 
