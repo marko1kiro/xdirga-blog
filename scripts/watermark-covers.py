@@ -147,6 +147,7 @@ SLUGS = [
     "tiktok-didenda-ue-1-91-miliar-euro-infinite-scroll",
     "gemini-helium-google-model-cepat-irit-token",
     "daftar-npwp-online-lewat-coretax-freelancer-usaha-kecil",
+    "muse-glimmer-1-5-model-ai-open-weight-gratis-meta",
 ]
 
 
