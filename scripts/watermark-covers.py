@@ -148,6 +148,7 @@ SLUGS = [
     "gemini-helium-google-model-cepat-irit-token",
     "daftar-npwp-online-lewat-coretax-freelancer-usaha-kecil",
     "muse-glimmer-1-5-model-ai-open-weight-gratis-meta",
+    "intellect-4-gratis-openrouter-model-284b-lisensi-mit",
 ]
 
 

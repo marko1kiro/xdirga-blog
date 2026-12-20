@@ -410,11 +410,11 @@ try {
   const noLainnyaLink = await evalJs(`!document.querySelector('a[href="/kategori/lainnya/"]')`);
   ok('nav: tidak ada tautan ke /kategori/lainnya/ di homepage', noLainnyaLink === true);
   const beritaHtml = await (await fetch(BASE + '/kategori/berita/')).text();
-  // Paginasi: PAGE_SIZE 3, Berita kini 19 artikel (tambah 1 tiap Berita baru),
-  // jadi artikel tertua bisa pindah ke halaman 7. Ambil semua halaman sampai
+  // Paginasi: PAGE_SIZE 3, Berita kini 61 artikel (tambah 1 tiap Berita baru),
+  // jadi artikel tertua bisa pindah halaman. Ambil semua halaman sampai
   // 404 supaya cek ini tidak basi lagi saat jumlah Berita bertambah.
   const beritaPages = [beritaHtml];
-  for (let p = 2; p <= 20; p++) {
+  for (let p = 2; p <= 60; p++) {
     const res = await fetch(BASE + `/kategori/berita/${p}/`);
     if (res.status !== 200) break;
     beritaPages.push(await res.text());
