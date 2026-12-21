@@ -151,6 +151,7 @@ SLUGS = [
     "intellect-4-gratis-openrouter-model-284b-lisensi-mit",
     "hafalan-nempel-lebih-lama-pakai-anki-flashcard-gratis",
     "antigravity-remote-agents-gratis-google-cloud",
+    "capyrun-aplikasi-ai-lokal-gratis-tanpa-coding",
 ]
 
 
