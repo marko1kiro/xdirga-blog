@@ -149,6 +149,7 @@ SLUGS = [
     "daftar-npwp-online-lewat-coretax-freelancer-usaha-kecil",
     "muse-glimmer-1-5-model-ai-open-weight-gratis-meta",
     "intellect-4-gratis-openrouter-model-284b-lisensi-mit",
+    "hafalan-nempel-lebih-lama-pakai-anki-flashcard-gratis",
 ]
 
 
