@@ -152,6 +152,7 @@ SLUGS = [
     "hafalan-nempel-lebih-lama-pakai-anki-flashcard-gratis",
     "antigravity-remote-agents-gratis-google-cloud",
     "capyrun-aplikasi-ai-lokal-gratis-tanpa-coding",
+    "rekam-layar-live-streaming-gratis-obs-studio",
 ]
 
 
