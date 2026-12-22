@@ -153,6 +153,7 @@ SLUGS = [
     "antigravity-remote-agents-gratis-google-cloud",
     "capyrun-aplikasi-ai-lokal-gratis-tanpa-coding",
     "rekam-layar-live-streaming-gratis-obs-studio",
+    "claude-sonnet-5-6-default-gratis-opus-5-6",
 ]
 
 
