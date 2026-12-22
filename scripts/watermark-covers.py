@@ -154,6 +154,7 @@ SLUGS = [
     "capyrun-aplikasi-ai-lokal-gratis-tanpa-coding",
     "rekam-layar-live-streaming-gratis-obs-studio",
     "claude-sonnet-5-6-default-gratis-opus-5-6",
+    "kimi-k3-2-flash-model-cepat-konteks-1-juta-token",
 ]
 
 
