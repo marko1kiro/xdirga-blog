@@ -157,6 +157,7 @@ SLUGS = [
     "kimi-k3-2-flash-model-cepat-konteks-1-juta-token",
     "kuota-cepat-habis-cek-aplikasi-paling-boros-penghemat-data",
     "zonos3-small-model-audio-open-weight-apache-2-0",
+    "neutts-mini-1-tts-gratis-di-hp-tanpa-gpu",
 ]
 
 
