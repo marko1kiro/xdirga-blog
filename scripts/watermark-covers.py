@@ -156,6 +156,7 @@ SLUGS = [
     "claude-sonnet-5-6-default-gratis-opus-5-6",
     "kimi-k3-2-flash-model-cepat-konteks-1-juta-token",
     "kuota-cepat-habis-cek-aplikasi-paling-boros-penghemat-data",
+    "zonos3-small-model-audio-open-weight-apache-2-0",
 ]
 
 
