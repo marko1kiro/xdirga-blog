@@ -158,6 +158,7 @@ SLUGS = [
     "kuota-cepat-habis-cek-aplikasi-paling-boros-penghemat-data",
     "zonos3-small-model-audio-open-weight-apache-2-0",
     "neutts-mini-1-tts-gratis-di-hp-tanpa-gpu",
+    "catat-kalori-gratis-myfitnesspal-tanpa-nebak",
 ]
 
 
