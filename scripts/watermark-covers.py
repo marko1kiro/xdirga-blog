@@ -160,6 +160,7 @@ SLUGS = [
     "neutts-mini-1-tts-gratis-di-hp-tanpa-gpu",
     "catat-kalori-gratis-myfitnesspal-tanpa-nebak",
     "glm-5-4-open-weight-780-gb-loop-transformer",
+    "devin-gratis-30-hari-pakai-paket-chatgpt",
 ]
 
 
