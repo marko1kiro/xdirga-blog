@@ -161,6 +161,7 @@ SLUGS = [
     "catat-kalori-gratis-myfitnesspal-tanpa-nebak",
     "glm-5-4-open-weight-780-gb-loop-transformer",
     "devin-gratis-30-hari-pakai-paket-chatgpt",
+    "daftar-nib-gratis-lewat-oss-legalitas-usaha-kecil",
 ]
 
 
