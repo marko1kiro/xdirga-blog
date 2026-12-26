@@ -164,6 +164,7 @@ SLUGS = [
     "daftar-nib-gratis-lewat-oss-legalitas-usaha-kecil",
     "hy4-1-flash-open-weight-220b-aktif-12b",
     "llm-jp-4-2-8b-gratis-lewati-model-33b",
+    "zotero-gratis-kelola-referensi-skripsi-daftar-pustaka-otomatis",
 ]
 
 
