@@ -166,6 +166,7 @@ SLUGS = [
     "llm-jp-4-2-8b-gratis-lewati-model-33b",
     "zotero-gratis-kelola-referensi-skripsi-daftar-pustaka-otomatis",
     "ling-3-3-flash-open-weight-560b-lisensi-mit",
+    "deepseek-search-api-bisa-cari-gambar",
 ]
 
 
