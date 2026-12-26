@@ -165,6 +165,7 @@ SLUGS = [
     "hy4-1-flash-open-weight-220b-aktif-12b",
     "llm-jp-4-2-8b-gratis-lewati-model-33b",
     "zotero-gratis-kelola-referensi-skripsi-daftar-pustaka-otomatis",
+    "ling-3-3-flash-open-weight-560b-lisensi-mit",
 ]
 
 
