@@ -167,6 +167,7 @@ SLUGS = [
     "zotero-gratis-kelola-referensi-skripsi-daftar-pustaka-otomatis",
     "ling-3-3-flash-open-weight-560b-lisensi-mit",
     "deepseek-search-api-bisa-cari-gambar",
+    "edit-audio-gratis-audacity-potong-rekaman-hilangkan-noise",
 ]
 
 
