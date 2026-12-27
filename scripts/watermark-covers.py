@@ -168,6 +168,7 @@ SLUGS = [
     "ling-3-3-flash-open-weight-560b-lisensi-mit",
     "deepseek-search-api-bisa-cari-gambar",
     "edit-audio-gratis-audacity-potong-rekaman-hilangkan-noise",
+    "vllm-0-36-0-rilis-1055-commit-qwen4-moe",
 ]
 
 
