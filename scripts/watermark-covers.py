@@ -172,6 +172,7 @@ SLUGS = [
     "mcp-server-git-bocorkan-token-lewat-pesan-error",
     "kompres-gabung-pdf-gratis-ilovepdf-tanpa-install",
     "eta-rl-27b-model-robot-tanpa-demo-manusia",
+    "hl-nano-lite-model-ai-64m-gratis-offline",
 ]
 
 
