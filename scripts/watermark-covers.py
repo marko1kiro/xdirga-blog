@@ -171,6 +171,7 @@ SLUGS = [
     "vllm-0-36-0-rilis-1055-commit-qwen4-moe",
     "mcp-server-git-bocorkan-token-lewat-pesan-error",
     "kompres-gabung-pdf-gratis-ilovepdf-tanpa-install",
+    "eta-rl-27b-model-robot-tanpa-demo-manusia",
 ]
 
 
