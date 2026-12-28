@@ -170,6 +170,7 @@ SLUGS = [
     "edit-audio-gratis-audacity-potong-rekaman-hilangkan-noise",
     "vllm-0-36-0-rilis-1055-commit-qwen4-moe",
     "mcp-server-git-bocorkan-token-lewat-pesan-error",
+    "kompres-gabung-pdf-gratis-ilovepdf-tanpa-install",
 ]
 
 
