@@ -174,6 +174,7 @@ SLUGS = [
     "eta-rl-27b-model-robot-tanpa-demo-manusia",
     "hl-nano-lite-model-ai-64m-gratis-offline",
     "cari-jalur-hiking-lari-alam-gratis-alltrails",
+    "duo-1-2-video-call-ai-tiga-jam-delapan-gpu",
 ]
 
 
