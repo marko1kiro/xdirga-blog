@@ -176,6 +176,7 @@ SLUGS = [
     "cari-jalur-hiking-lari-alam-gratis-alltrails",
     "duo-1-2-video-call-ai-tiga-jam-delapan-gpu",
     "jadwalkan-posting-instagram-facebook-gratis-meta-business-suite",
+    "minicpm-o-5-5-open-weight-35b-dengar-lihat-bicara",
 ]
 
 
