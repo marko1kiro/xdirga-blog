@@ -180,6 +180,7 @@ SLUGS = [
     "kode-gemini-4-hydrogen-carbon-dicuri-pas-natal",
     "buku-teks-kuliah-gratis-openstax",
     "qwen-image-3-5-edit-seratus-kali-tanpa-berubah-sendiri",
+    "qwen-audio-4-dengar-sambil-bicara-transkripsi-153-bahasa",
 ]
 
 
