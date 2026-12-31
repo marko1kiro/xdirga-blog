@@ -179,6 +179,7 @@ SLUGS = [
     "minicpm-o-5-5-open-weight-35b-dengar-lihat-bicara",
     "kode-gemini-4-hydrogen-carbon-dicuri-pas-natal",
     "buku-teks-kuliah-gratis-openstax",
+    "qwen-image-3-5-edit-seratus-kali-tanpa-berubah-sendiri",
 ]
 
 
