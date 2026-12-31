@@ -178,6 +178,7 @@ SLUGS = [
     "jadwalkan-posting-instagram-facebook-gratis-meta-business-suite",
     "minicpm-o-5-5-open-weight-35b-dengar-lihat-bicara",
     "kode-gemini-4-hydrogen-carbon-dicuri-pas-natal",
+    "buku-teks-kuliah-gratis-openstax",
 ]
 
 
