@@ -182,6 +182,7 @@ SLUGS = [
     "qwen-image-3-5-edit-seratus-kali-tanpa-berubah-sendiri",
     "qwen-audio-4-dengar-sambil-bicara-transkripsi-153-bahasa",
     "libreoffice-gratis-pengganti-microsoft-office",
+    "river-1-base-model-open-weight-2-66t-empat-orang",
 ]
 
 
