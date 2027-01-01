@@ -181,6 +181,7 @@ SLUGS = [
     "buku-teks-kuliah-gratis-openstax",
     "qwen-image-3-5-edit-seratus-kali-tanpa-berubah-sendiri",
     "qwen-audio-4-dengar-sambil-bicara-transkripsi-153-bahasa",
+    "libreoffice-gratis-pengganti-microsoft-office",
 ]
 
 
