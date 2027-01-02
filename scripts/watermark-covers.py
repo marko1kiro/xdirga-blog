@@ -184,6 +184,7 @@ SLUGS = [
     "libreoffice-gratis-pengganti-microsoft-office",
     "river-1-base-model-open-weight-2-66t-empat-orang",
     "inpherio-live-ai-lokal-iphone-model-80b-offline",
+    "google-lens-foto-tulisan-asing-terjemahkan-cari-produk",
 ]
 
 
